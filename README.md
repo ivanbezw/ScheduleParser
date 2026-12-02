@@ -43,7 +43,7 @@ Use the Raw URL of your Gist file (the direct link to the JSON content provided 
 
 #### Setup
 1. Clone the repository:
-   git clone https://github.com/yourusername/ScheduleParser.git
+   git clone https://github.com/ivanbezw/ScheduleParser.git
    cd ScheduleParser
 
 2. Build the project:
@@ -105,7 +105,7 @@ Settings are saved to config.json.
 
 #### Развертывание
 1. Клонирование репозитория:
-   git clone https://github.com/yourusername/ScheduleParser.git
+   git clone https://github.com/ivanbezw/ScheduleParser.git
    cd ScheduleParser
 
 2. Сборка:
